@@ -39,5 +39,5 @@ Gem::Specification.new do |spec|
   spec.add_dependency "rubocop-rails", "2.38.0"
   spec.add_dependency "rubocop-rake", "0.7.1"
   spec.add_dependency "rubocop-rspec", "3.11.0"
-  spec.add_dependency "rubocop-rspec_rails", "2.33.0"
+  spec.add_dependency "rubocop-rspec_rails", "2.34.0"
 end
